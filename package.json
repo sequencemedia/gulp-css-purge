@@ -1,6 +1,6 @@
 {
   "name": "@sequencemedia/gulp-css-purge",
-  "version": "1.1.352",
+  "version": "1.1.353",
   "description": "CSS Purge for Gulp",
   "keywords": [
     "gulp plugin",
